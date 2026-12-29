@@ -5,6 +5,7 @@ A config-driven computer vision pipeline that tracks unique people across video 
 
 
 ## Project Structure
+```text
 testcv2/
 ├── .streamlit/
 │   └── config.toml                   # Streamlit theme/config settings
@@ -29,6 +30,9 @@ testcv2/
 ├── app.py                            # Streamlit UI (visual 4-point zone / 2-point line editor & results dashboard)
 ├── requirements.txt
 └── README.md
+```
+
+
 
 
 
