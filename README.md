@@ -5,27 +5,30 @@ A config-driven computer vision pipeline that tracks unique people across video 
 
 
 ## Project Structure
-
 testcv2/
-    app.py                        # Streamlit UI (visual 4-point zone / 2-point line editor & results dashboard)
-    config/
-       zones_example.json        # Documented example config schema
-       video1.json               # Front-facing turnstile entrance (268221424.webm)
-       video2.json               # Angled overhead turnstile entrance (268221963.webm)
-       video3.json               # Retail store CCTV preset
-       vidssave.com_HD_CCTV_Cam.json # Interactive config drawn in Streamlit for retail store video
-    ground_truth/
-       manual_count.csv          # Template for manual hand-count evaluation
-    outputs/                      # Generated annotated videos, CSVs, and summary.json
-    src/  
-│     main.py                   # CLI entry point (frame loop, FPS reporting, exports)
-      geometry.py               # Config loader (normalized/pixel coords), line & polygon math
-      analytics.py              # Per-ID state, directional crossing logic, dwell & occupancy tracking
-      visualizer.py             # Bounding boxes, track IDs, trails, zones, line arrow, live HUD
-      evaluate.py               # Manual count vs system CSV error-rate reporter
-    videos/                       # Input video files (gitignored)
-    requirements.txt
-    README.md
+├── .streamlit/
+│   └── config.toml                   # Streamlit theme/config settings
+├── config/
+│   ├── bytetrack_custom.yaml         # Tuned ByteTrack config (higher track_buffer)
+│   ├── zones_example.json            # Documented example config schema
+│   ├── video1.json                   # Front-facing turnstile entrance (268221424.webm)
+│   ├── video2.json                   # Angled overhead turnstile entrance (268221963.webm)
+│   ├── video3.json                   # Retail store CCTV preset
+│   └── vidssave.com_HD_CCTV_Cam.json # Interactive config drawn in Streamlit for retail store video
+├── ground_truth/
+│   └── manual_count.csv              # Template for manual hand-count evaluation
+├── outputs/                          # Generated annotated videos, CSVs, and summary.json
+├── src/
+│   ├── __init__.py
+│   ├── main.py                       # CLI entry point (frame loop, FPS reporting, exports)
+│   ├── geometry.py                   # Config loader (normalized/pixel coords), line & polygon math
+│   ├── analytics.py                  # Per-ID state, directional crossing logic, dwell & occupancy tracking
+│   ├── visualizer.py                 # Bounding boxes, track IDs, trails, zones, line arrow, live HUD
+│   └── evaluate.py                   # Manual count vs system CSV error-rate reporter
+├── videos/                           # Input video files (gitignored)
+├── app.py                            # Streamlit UI (visual 4-point zone / 2-point line editor & results dashboard)
+├── requirements.txt
+└── README.md
 
 
 
