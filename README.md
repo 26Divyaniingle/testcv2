@@ -110,8 +110,8 @@ Saved under `outputs/<video_stem>/`:
 
 | Video | Config | Model / Tracker | Resolution / Video FPS | Frames | Processing FPS (CPU) | IN | OUT | Peak Net Occ | Peak Zone Occ | Unique Tracks (raw / filtered) |
 | :--- | :--- | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `268221424.webm` | `config/video1.json` | `yolo11n.pt` / `bytetrack.yaml` | 580x326 / 25.00 | 1311 | 23.83 | 2 | 2 | 1 | 1 (`turnstile_corridor`) | — / 6 |
-| `268221963.webm` | `config/video2.json` | `yolo11n.pt` / `bytetrack.yaml` | 580x326 / 25.00 | 1212 | 26.06 | 1 | 2 | 0 | 1 (`entrance_lobby`) | — |
+| `268221424.webm` | `config/video1.json` | `yolo11n.pt` / `bytetrack.yaml` | 580x326 / 25.00 | 1311 | 23.83 | 2 | 2 | 1 | 1 (`turnstile_corridor`) | 5 / 6 |
+| `268221963.webm` | `config/video2.json` | `yolo11n.pt` / `bytetrack.yaml` | 580x326 / 25.00 | 1212 | 26.06 | 1 | 2 | 0 | 1 (`entrance_lobby`) |
 | `retail store 480P.mp4` | `config/vidssave.com_HD_CCTV_Cam.json` | `yolov8n.pt` / `bytetrack_custom.yaml` | 846x480 / 13.09 | 1452 | 19.92 | 4 | 3 | 5 | 7 (`main_zone`) | 53 / 50 |
 
 
