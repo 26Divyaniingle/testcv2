@@ -149,6 +149,15 @@ To fix this, I added `config/bytetrack_custom.yaml` (raising `track_buffer` to `
 
 Manual counts are recorded in [ground_truth/manual_count.csv](ground_truth/manual_count.csv) and evaluated with `src/evaluate.py` (saved to `outputs/<video_stem>/evaluation.json`).
 
+to compare manual_count vs system_count
+first you have to check and note the video in /out count manually
+to compare it with system count
+
+in manual counting count 3 things:
+1.IN
+2.OUT
+3.OCCUPANCY
+
 | Video (Segment) | Metric | Manual | System | Diff | Error % |
 | :--- | :--- | ---: | ---: | ---: | ---: |
 | `268221424.webm` (0–52.4s) | `in_count` | 2 | 2 | 0 | **0.0%** |
