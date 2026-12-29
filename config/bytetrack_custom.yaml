@@ -1,0 +1,11 @@
+# Tuned ByteTrack configuration for CCTV entrances and crowded retail scenes.
+# Increases track_buffer so temporarily occluded people keep their original ID
+# instead of fragmenting into dozens of new IDs.
+
+tracker_type: bytetrack
+track_high_thresh: 0.45
+track_low_thresh: 0.10
+new_track_thresh: 0.50
+track_buffer: 90
+match_thresh: 0.85
+fuse_score: true

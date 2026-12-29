@@ -1,0 +1,47 @@
+{
+  "normalized": true,
+  "counting_line": {
+    "name": "entrance_line",
+    "start": [
+      0.8939,
+      0.4925
+    ],
+    "end": [
+      0.7415,
+      0.9806
+    ],
+    "in_side": "negative"
+  },
+  "zones": [
+    {
+      "name": "main_zone",
+      "polygon": [
+        [
+          0.0439,
+          0.086
+        ],
+        [
+          0.4171,
+          0.0387
+        ],
+        [
+          0.9512,
+          0.2194
+        ],
+        [
+          0.1963,
+          0.957
+        ]
+      ]
+    }
+  ],
+  "tracking": {
+    "model": "yolov8n.pt",
+    "tracker": "config/bytetrack_custom.yaml",
+    "conf_threshold": 0.3,
+    "iou_threshold": 0.5,
+    "min_track_frames": 5,
+    "crossing_cooldown_frames": 15,
+    "crossing_hysteresis_px": 8.0
+  }
+}

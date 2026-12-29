@@ -1,0 +1,24 @@
+{
+  "total_unique_tracks_raw": 53,
+  "total_unique_tracks_filtered": 50,
+  "initial_occupancy": 2,
+  "in_count": 4,
+  "out_count": 3,
+  "net_occupancy_final": 3,
+  "peak_net_occupancy": 5,
+  "peak_zone_occupancy": {
+    "main_zone": 7
+  },
+  "video": "C:\\Users\\Desktop\\testcv2\\videos\\vidssave.com HD CCTV Camera video 3MP 4MP iProx CCTV HDCCTVCameras.net retail store 480P.mp4",
+  "config": "C:\\Users\\Desktop\\testcv2\\config\\vidssave.com_HD_CCTV_Cam.json",
+  "resolution": "846x480",
+  "video_fps": 13.09,
+  "frames_processed": 1452,
+  "processing_seconds": 72.89,
+  "processing_fps": 19.92,
+  "model": "yolov8n.pt",
+  "tracker": "config/bytetrack_custom.yaml",
+  "annotated_video": "outputs\\vidssave.com HD CCTV Camera video 3MP 4MP iProx CCTV HDCCTVCameras.net retail store 480P\\vidssave.com HD CCTV Camera video 3MP 4MP iProx CCTV HDCCTVCameras.net retail store 480P_annotated.mp4",
+  "occupancy_csv": "outputs\\vidssave.com HD CCTV Camera video 3MP 4MP iProx CCTV HDCCTVCameras.net retail store 480P\\occupancy_timeseries.csv",
+  "dwell_csv": "outputs\\vidssave.com HD CCTV Camera video 3MP 4MP iProx CCTV HDCCTVCameras.net retail store 480P\\track_dwell_times.csv"
+}

@@ -1,0 +1,31 @@
+{
+  "_comment": "Configuration for videos/268221424.webm (front-facing turnstile entrance view, 580x326).",
+  "normalized": true,
+  "counting_line": {
+    "name": "turnstile_line",
+    "start": [0.30, 0.52],
+    "end": [0.75, 0.56],
+    "in_side": "negative",
+    "_comment_in_side": "Line goes left->right across turnstiles. Adjust to 'positive' if IN/OUT are swapped for your convention."
+  },
+  "zones": [
+    {
+      "name": "turnstile_corridor",
+      "polygon": [
+        [0.24, 0.28],
+        [0.76, 0.28],
+        [0.74, 0.96],
+        [0.16, 0.85]
+      ]
+    }
+  ],
+  "tracking": {
+    "model": "yolov8n.pt",
+    "tracker": "config/bytetrack_custom.yaml",
+    "conf_threshold": 0.3,
+    "iou_threshold": 0.5,
+    "min_track_frames": 5,
+    "crossing_cooldown_frames": 15,
+    "crossing_hysteresis_px": 8
+  }
+}

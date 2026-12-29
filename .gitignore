@@ -1,0 +1,34 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Model weights (auto-downloaded by ultralytics)
+*.pt
+*.onnx
+*.engine
+
+# Large media files (keep directory structure via .gitkeep)
+videos/*.mp4
+videos/*.avi
+videos/*.mov
+videos/*.mkv
+videos/*.webm
+outputs/**/*.mp4
+outputs/**/*.avi
+outputs/**/*.mov
+outputs/**/*.mkv
+outputs/**/*.webm
+outputs/*.jpg
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

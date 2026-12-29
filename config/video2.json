@@ -1,0 +1,31 @@
+{
+  "_comment": "Configuration for videos/268221963.webm (angled overhead turnstile view, 580x326).",
+  "normalized": true,
+  "counting_line": {
+    "name": "turnstile_line",
+    "start": [0.15, 0.56],
+    "end": [0.68, 0.42],
+    "in_side": "positive",
+    "_comment_in_side": "Line goes left->right along the turnstile entrance. Adjust to 'negative' if IN/OUT are swapped."
+  },
+  "zones": [
+    {
+      "name": "entrance_lobby",
+      "polygon": [
+        [0.08, 0.30],
+        [0.68, 0.25],
+        [0.80, 0.78],
+        [0.22, 0.95]
+      ]
+    }
+  ],
+  "tracking": {
+    "model": "yolov8n.pt",
+    "tracker": "config/bytetrack_custom.yaml",
+    "conf_threshold": 0.3,
+    "iou_threshold": 0.5,
+    "min_track_frames": 5,
+    "crossing_cooldown_frames": 15,
+    "crossing_hysteresis_px": 8
+  }
+}

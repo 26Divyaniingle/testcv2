@@ -1,0 +1,31 @@
+{
+  "_comment": "Example configuration for one video. Use pixel coordinates or set normalized=true for 0.0-1.0 coordinates.",
+  "normalized": true,
+  "counting_line": {
+    "name": "entrance_line",
+    "start": [0.1, 0.55],
+    "end": [0.9, 0.55],
+    "in_side": "positive",
+    "_comment_in_side": "Set 'positive' or 'negative' depending on which side of the directed line (start -> end) counts as IN. Swap if IN and OUT appear reversed."
+  },
+  "zones": [
+    {
+      "name": "lobby_zone",
+      "polygon": [
+        [0.15, 0.35],
+        [0.85, 0.35],
+        [0.85, 0.85],
+        [0.15, 0.85]
+      ]
+    }
+  ],
+  "tracking": {
+    "model": "yolov8n.pt",
+    "tracker": "config/bytetrack_custom.yaml",
+    "conf_threshold": 0.3,
+    "iou_threshold": 0.5,
+    "min_track_frames": 5,
+    "crossing_cooldown_frames": 15,
+    "crossing_hysteresis_px": 8
+  }
+}
