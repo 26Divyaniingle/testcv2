@@ -65,7 +65,7 @@ pip install -r requirements.txt
 
 Copy `config/zones_example.json` and edit coordinates (use `"normalized": true` for `0.0–1.0` coordinates so configs scale cleanly across resolutions):
 
-##json
+```json
 {
   "normalized": true,
   "counting_line": {
@@ -95,7 +95,7 @@ Copy `config/zones_example.json` and edit coordinates (use `"normalized": true` 
     "crossing_hysteresis_px": 8
   }
 }
-
+```
 
 - **`in_side`: `"positive"` or `"negative"` — controls which side of the directed line (`start -> end`) counts as `IN`. If the green `IN` arrow points the wrong way, flip it.
 - **`min_track_frames`:Ignores brief false detections (default `5`).
